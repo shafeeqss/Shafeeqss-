@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">OTP Shield</string>
+    <string name="nav_shield">Shield</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_guard">Guard</string>
+    <string name="shield_hero_title">OTP Threat Shield</string>
+    <string name="shield_hero_subtitle">Inspect SMS &amp; email OTPs before you act</string>
+    <string name="shield_input_label">Paste OTP message or link to inspect</string>
+    <string name="shield_input_placeholder">e.g. Your verification code is 482917. Do not share this code...</string>
+    <string name="shield_analyze_action">Inspect Message</string>
+    <string name="shield_paste_action">Paste</string>
+    <string name="shield_clear_action">Clear</string>
+    <string name="vault_title">2FA Vault</string>
+    <string name="vault_add_account">Add Account</string>
+    <string name="vault_empty_title">Your Local 2FA Vault Is Ready</string>
+    <string name="vault_empty_subtitle">Store RFC 6238 TOTP authenticator keys securely on-device with live countdowns and auto-clearing clipboard.</string>
+    <string name="rules_title">Sender &amp; Domain Rules</string>
+    <string name="rules_add_action">Add Rule</string>
+    <string name="guard_title">Security Guard</string>
+    <string name="clipboard_cleared_notice">Clipboard wiped for your safety</string>
+</resources>

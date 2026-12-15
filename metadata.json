@@ -1,0 +1,6 @@
+{
+  "name": "OTP Shield",
+  "description": "Offline-first 2FA TOTP authenticator and OTP phishing & scam analyzer with clipboard auto-wipe and screenshot protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
